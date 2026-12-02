@@ -11,3 +11,11 @@ MOST IMPORTANT: Use a UXTheme Patcher, e.g. Windhawk UXTheme Hook mod or SecureU
 <img width="1482" height="732" alt="Screenshot 2026_12_02_18_13_22" src="https://github.com/user-attachments/assets/a6377fcd-afc9-4de7-ab33-d77bc240acc6" />
 
 if you are asking, i drew the "Aero11 Longhorn" And the smileyface by myself, the theme doesnt come with that.
+
+# Credit where credit is due
+
+Credits to Sand216 and VaporVance for creating the basis for this theme. Links:
+
+https://github.com/vaporvance/aero10
+
+https://github.com/Sand216/Aero11
